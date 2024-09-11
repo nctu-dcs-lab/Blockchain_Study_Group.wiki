@@ -18,7 +18,7 @@ Welcome to the Blockchain_Study_Group wiki!
 | 6  | Bitcoin Network & Mining Difficulty | Playlist - BTC Network (06) / BTC Mining Difficulty (07) | - |
 | 7  | Bitcoin Mining & Scripts | Playlist - BTC Mining (08) / BTC Bitcoin Script (09) | - |
 | 8  | Bitcoin Forks & Anonymity | Playlist - BTC Fork (10) / BTC Anonymity (12) | - |
-| 9  | Ethereum Overview | Playlist - ETH Overview (14) | - |
+| 9  | Ethereum Overview | Playlist - ETH Overview (14) | 林楷偉 |
 | 10 | Ethereum Accounts & State Trees | Playlist - ETH Accounts (15) / ETH State Tree (16) | - |
 | 11 | Ethereum Transaction Trees & GHOST | Playlist - ETH Transaction and Receipt Trees (17) / ETH GHOST (18) | - |
 | 12 | Ethereum Mining & Proof of Stake | Playlist - ETH Mining Algorithm (19) / Proof of Stake (21) | - |
