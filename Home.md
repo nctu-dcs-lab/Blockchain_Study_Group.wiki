@@ -10,7 +10,7 @@ Welcome to the Blockchain_Study_Group wiki!
 
 | **Week** | **Topic** | **Source** | **Owner** |
 |----------|-----------|------------|-----------|
-| 1  | Money, Ledgers, and Bitcoin | Class - Session 2 | - |
+| 1  | Money, Ledgers, and Bitcoin | Class - Session 2 | 洪崇維 |
 | 2  | Cryptography in Bitcoin | Playlist - BTC Cryptographic Principles (02) / Class - Session 3 | - |
 | 3  | Blockchain Basics | Playlist - BTC Data Structure (03) / Class - Session 4 | - |
 | 4  | Consensus Mechanisms | Playlist - BTC Protocol (04) / Class - Session 4 | - |
