@@ -16,7 +16,7 @@ Welcome to the Blockchain_Study_Group wiki!
 | 4  | Consensus Mechanisms | Playlist - BTC Protocol (04) / Class - Session 4 | 張百寬 |
 | 5  | Blockchain Transactions & UTXO | Playlist - BTC Implementation (05) / Class - Session 5 | 洪崇維 |
 | 6  | Bitcoin Network & Mining Difficulty | Playlist - BTC Network (06) / BTC Mining Difficulty (07) | 張百寬 |
-| 7  | Bitcoin Mining & Scripts | Playlist - BTC Mining (08) / BTC Bitcoin Script (09) | - |
+| 7  | Bitcoin Mining & Scripts | Playlist - BTC Mining (08) / BTC Bitcoin Script (09) | 曾丞綱|
 | 8  | Bitcoin Forks & Anonymity | Playlist - BTC Fork (10) / BTC Anonymity (12) | 曾丞綱 |
 | 9  | Ethereum Overview | Playlist - ETH Overview (14) | 林楷偉 |
 | 10 | Ethereum Accounts & State Trees | Playlist - ETH Accounts (15) / ETH State Tree (16) | 盧湧恩 |
