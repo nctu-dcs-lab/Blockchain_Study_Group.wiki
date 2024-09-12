@@ -1,5 +1,11 @@
 Welcome to the Blockchain_Study_Group wiki!
 
+## Our Mission
+
+Our goal is to ensure that every member of the Blockchain Study Group develops a strong, shared foundation of blockchain knowledge. Through our weekly meetings, we aim to foster collective learning, helping everyone progress more efficiently than they would on their own.
+
+Let’s keep learning and growing together! 😎😎😎
+
 ## Learning Resources
 
 中文教材：
