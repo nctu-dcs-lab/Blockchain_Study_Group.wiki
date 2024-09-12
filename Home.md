@@ -28,3 +28,20 @@ Welcome to the Blockchain_Study_Group wiki!
 | 11/12 | Technical Challenges | Class - Session 7 | - |
 | 11/19 | Public Policy & Permissioned Systems | Class - Session 8 / 9 | - |
 | 11/19 | Hyperladger Frabric | - | - |
+
+## Email template
+
+Hi all,
+
+本周主題:
+
+Money, Ledgers, and Bitcoin  
+Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Cryptography-in-Bitcoin  
+洪崇維  
+  
+Cryptography in Bitcoin  
+Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers,-and-Bitcoin  
+盧湧恩  
+
+
+然後加入 Google Calendar
