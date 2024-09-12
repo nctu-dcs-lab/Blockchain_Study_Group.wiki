@@ -1,4 +1,4 @@
-Welcome to the Blockchain_Study_Group wiki!
+## Learning Resources
 
 中文教材：
 [区块链技术与应用 - YouTube](https://www.youtube.com/playlist?list=PLnTPdMjBRmAYehJkVbAXqxO-0cc9ALC6V)
