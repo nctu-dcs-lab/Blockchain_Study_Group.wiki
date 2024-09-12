@@ -1,3 +1,5 @@
+Welcome to the Blockchain_Study_Group wiki!
+
 ## Learning Resources
 
 中文教材：
