@@ -35,11 +35,11 @@ Hi all,
 
 本周主題:
 
-Money, Ledgers, and Bitcoin  
+**Money, Ledgers, and Bitcoin** 
 Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Cryptography-in-Bitcoin  
 洪崇維  
   
-Cryptography in Bitcoin  
+**Cryptography in Bitcoin**  
 Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers,-and-Bitcoin  
 盧湧恩  
 
