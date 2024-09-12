@@ -8,21 +8,21 @@ Welcome to the Blockchain_Study_Group wiki!
 
 ## Schedule
 
-| **Week** | **Topic** | **Source** | **Owner** |
+| **Date** | **Topic** | **Source** | **Owner** |
 |----------|-----------|------------|-----------|
-| 1  | Money, Ledgers, and Bitcoin | Class - Session 2 | 洪崇維 |
-| 2  | Cryptography in Bitcoin | Playlist - BTC Cryptographic Principles (02) / Class - Session 3 | 盧湧恩 |
-| 3  | Blockchain Basics | Playlist - BTC Data Structure (03) / Class - Session 4 | 林楷偉 |
-| 4  | Consensus Mechanisms | Playlist - BTC Protocol (04) / Class - Session 4 | 張百寬 |
-| 5  | Blockchain Transactions & UTXO | Playlist - BTC Implementation (05) / Class - Session 5 | 洪崇維 |
-| 6  | Bitcoin Network & Mining Difficulty | Playlist - BTC Network (06) / BTC Mining Difficulty (07) | 張百寬 |
-| 7  | Bitcoin Mining & Scripts | Playlist - BTC Mining (08) / BTC Bitcoin Script (09) | 曾丞綱|
-| 8  | Bitcoin Forks & Anonymity | Playlist - BTC Fork (10) / BTC Anonymity (12) | 曾丞綱 |
-| 9  | Ethereum Overview | Playlist - ETH Overview (14) | 林楷偉 |
-| 10 | Ethereum Accounts & State Trees | Playlist - ETH Accounts (15) / ETH State Tree (16) | 盧湧恩 |
-| 11 | Ethereum Transaction Trees & GHOST | Playlist - ETH Transaction and Receipt Trees (17) / ETH GHOST (18) | - |
-| 12 | Ethereum Mining & Proof of Stake | Playlist - ETH Mining Algorithm (19) / Proof of Stake (21) | - |
-| 13 | Smart Contracts & DApps | Playlist - ETH Smart Contracts (22) / Class - Session 6 | - |
-| 14 | Technical Challenges | Class - Session 7 | - |
-| 15 | Public Policy & Permissioned Systems | Class - Session 8 / 9 | - |
-| 16 | Hyperladger Frabric | - | - |
+| 9/24  | Money, Ledgers, and Bitcoin | Class - Session 2 | 洪崇維 |
+| 9/24  | Cryptography in Bitcoin | Playlist - BTC Cryptographic Principles (02) / Class - Session 3 | 盧湧恩 |
+| 10/1  | Blockchain Basics | Playlist - BTC Data Structure (03) / Class - Session 4 | 林楷偉 |
+| 10/1  | Consensus Mechanisms | Playlist - BTC Protocol (04) / Class - Session 4 | 張百寬 |
+| 10/8  | Blockchain Transactions & UTXO | Playlist - BTC Implementation (05) / Class - Session 5 | 洪崇維 |
+| 10/8  | Bitcoin Network & Mining Difficulty | Playlist - BTC Network (06) / BTC Mining Difficulty (07) | 張百寬 |
+| 10/15  | Bitcoin Mining & Scripts | Playlist - BTC Mining (08) / BTC Bitcoin Script (09) | 曾丞綱|
+| 10/15  | Bitcoin Forks & Anonymity | Playlist - BTC Fork (10) / BTC Anonymity (12) | 曾丞綱 |
+| 10/29  | Ethereum Overview | Playlist - ETH Overview (14) | 林楷偉 |
+| 10/29 | Ethereum Accounts & State Trees | Playlist - ETH Accounts (15) / ETH State Tree (16) | 盧湧恩 |
+| 11/5 | Ethereum Transaction Trees & GHOST | Playlist - ETH Transaction and Receipt Trees (17) / ETH GHOST (18) | - |
+| 11/5 | Ethereum Mining & Proof of Stake | Playlist - ETH Mining Algorithm (19) / Proof of Stake (21) | - |
+| 11/12 | Smart Contracts & DApps | Playlist - ETH Smart Contracts (22) / Class - Session 6 | - |
+| 11/12 | Technical Challenges | Class - Session 7 | - |
+| 11/19 | Public Policy & Permissioned Systems | Class - Session 8 / 9 | - |
+| 11/19 | Hyperladger Frabric | - | - |
