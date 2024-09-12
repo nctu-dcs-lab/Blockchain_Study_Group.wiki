@@ -44,4 +44,4 @@ Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers
 盧湧恩  
 
 
-然後加入 Google Calendar
+用 Google Calendar 建立活動
