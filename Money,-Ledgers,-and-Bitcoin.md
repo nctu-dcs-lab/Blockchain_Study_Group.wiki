@@ -160,7 +160,6 @@
 6. **全面性（Comprehensive）**
    - Ledger 應該能夠包含所有相關的交易和活動紀錄，提供完整的經濟活動視圖。
 
-![p8](https://hackmd.io/_uploads/ry_OIlhpA.jpg)
 ### 支付系統
 
 1. **概述**
