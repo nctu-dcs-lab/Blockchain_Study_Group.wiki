@@ -59,5 +59,5 @@ Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers
 比特幣分類帳
 早期支付數位貨幣失敗原因 比特幣解決得了什麼
 
-How to convert public key into address in detail
+How to convert public key into address in detail  
 雜湊與加密差別
