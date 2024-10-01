@@ -51,3 +51,8 @@ Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers
 
 
 用 Google Calendar 建立活動
+
+## QA
+
+交易帳本與餘額帳本 的優勢比較
+單一記帳與雙重記帳 實例
