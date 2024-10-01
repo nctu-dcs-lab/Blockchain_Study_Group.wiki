@@ -54,5 +54,7 @@ Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers
 
 ## QA
 
-交易帳本與餘額帳本 的優勢比較
-單一記帳與雙重記帳 實例
+交易帳本與餘額帳本 的優勢比較  
+單一記帳與雙重記帳 實例  
+比特幣分類帳
+早期支付數位貨幣失敗原因 比特幣解決得了什麼
