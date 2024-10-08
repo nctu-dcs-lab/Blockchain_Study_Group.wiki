@@ -1,7 +1,5 @@
 # Blockchain Basics
 
-[TOC]
-
 ## Data Structure
 * Difficulty Target：找到比target小的值，以每10分鐘產生一區塊估算，困難值每2016個區塊會調整一次。
 * 調整挖礦難度的目的：保證比特幣的稀缺性，同時也能保證網路的安全性。
