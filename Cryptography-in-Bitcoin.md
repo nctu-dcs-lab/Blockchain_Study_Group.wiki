@@ -117,7 +117,38 @@ Definition: A shorter, hashed version of the public key.
 
 **Function:** Serves as the recipient's address in transactions. (public → bank address, private key → password)
 
+**An address represents a specific type locking script to be placed on some bitcoins.**
+
+補充：locking script (ScriptPubKey) → A ScriptPubKey is often called a locking script because it locks the bitcoin until someone can provide an answer to unlock the bitcoin.
+
+## Bitcoin Address Format
+
+### P2PKH (Pay-to-Public-Key-Hash), Legacy
+
+![http://bitcoinwiki.org/wp-content/uploads/2023/12/700px-BitcoinAddress.png](http://bitcoinwiki.org/wp-content/uploads/2023/12/700px-BitcoinAddress.png)
+
+![https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a55172c3a1362b3bc5bc_legacy-graph.png](https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a55172c3a1362b3bc5bc_legacy-graph.png)
+
+### P2WPKH(Pay-to-Witness-Public-Key-Hash), Native SegWit
+
+![https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a5c28de8a735516a5b30_nativeseg-graph.png](https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a5c28de8a735516a5b30_nativeseg-graph.png)
+
+### P2SH, P2SH-P2WPKH, and (2SH - P2WSH; Pay-to-Script, Nested SegWit Format
+
+![https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a736c6089aa6ce3802ec_nestedseg-graph.png](https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a736c6089aa6ce3802ec_nestedseg-graph.png)
+
+### P2TR(Pay-to-Taproot), Taproot
+
+![https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a7cd02d72f9a96f1a9a0_taproot-graph.png](https://cdn.prod.website-files.com/5ff21113877dd79ed7913b57/6658a7cd02d72f9a96f1a9a0_taproot-graph.png)
+
+## Hashing vs Encryption
+
+**Hashing** is a one-way function primarily used for verifying data integrity
+
+**Encryption** is a two-way process used for securing data by making it unreadable without a key
+
 # Reference
 
 - https://youtu.be/bBC-nXj3Ng4?si=I6pTEQjEkxYVpXga
 - https://personal.ntu.edu.sg/ehchua/programming/blockchain/bitcoin.html
+- [https://learnmeabitcoin.com](https://learnmeabitcoin.com)
