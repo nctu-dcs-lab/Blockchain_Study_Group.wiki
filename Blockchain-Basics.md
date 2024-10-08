@@ -32,6 +32,9 @@ https://en.wikipedia.org/wiki/Merkle_tree
 https://syshen.medium.com/%E5%8D%80%E5%A1%8A%E9%8F%88%E5%84%B2%E5%82%99%E8%AD%89%E6%98%8E-proof-of-reserve-235375de3278 
 
 ## Digital Signature
+* 保證收到資料的正確性
+*有效防止被中途攔截並竄改資料的情形
+
 ![image](https://hackmd.io/_uploads/Byo33NWyyl.png)
 
 https://medium.com/@enterprise.eric320/%E4%B8%8D%E6%87%82%E7%A8%8B%E5%BC%8F-%E4%B9%9F%E8%83%BD%E7%90%86%E8%A7%A3%E7%9A%84%E5%8D%80%E5%A1%8A%E9%8F%88%E9%8C%A2%E5%8C%85%E6%8A%80%E8%A1%93%E5%8E%9F%E7%90%86-%E4%BA%8C-%E9%9D%9E%E5%B0%8D%E7%A8%B1%E5%8A%A0%E5%AF%86-%E6%95%B8%E4%BD%8D%E7%B0%BD%E7%AB%A0-a401f4cce623
