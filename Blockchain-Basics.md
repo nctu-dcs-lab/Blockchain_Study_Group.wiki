@@ -33,9 +33,6 @@ https://en.wikipedia.org/wiki/Merkle_tree
 ### Proof of Reserves, PoR (儲備證明)
 https://syshen.medium.com/%E5%8D%80%E5%A1%8A%E9%8F%88%E5%84%B2%E5%82%99%E8%AD%89%E6%98%8E-proof-of-reserve-235375de3278 
 
-### Verkle Tree
-https://limaois.me/archives/349
-
 ## Digital Signature
 ![image](https://hackmd.io/_uploads/Byo33NWyyl.png)
 
