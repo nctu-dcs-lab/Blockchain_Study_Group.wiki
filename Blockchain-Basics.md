@@ -33,7 +33,7 @@ https://syshen.medium.com/%E5%8D%80%E5%A1%8A%E9%8F%88%E5%84%B2%E5%82%99%E8%AD%89
 
 ## Digital Signature
 * 保證收到資料的正確性
-*有效防止被中途攔截並竄改資料的情形
+* 有效防止被中途攔截並竄改資料的情形
 
 ![image](https://hackmd.io/_uploads/Byo33NWyyl.png)
 
