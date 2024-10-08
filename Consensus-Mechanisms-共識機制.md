@@ -4,12 +4,11 @@
 * Bitcoin addresses：比特幣地址是一個用於接收和發送比特幣的唯一標識符，可類比於銀行帳號。比特幣地址由公開密鑰生成，通過雜湊函數產生一組獨特的字串。每個比特幣地址都是唯一的，並與公開密鑰和私密密鑰相聯，確保了交易的隱私性與安全性。
 ![image](https://github.com/user-attachments/assets/259eeb2d-7464-49c1-9e48-f15af64d6de0)
 
-
 * Hash function：將任意長度的輸入數據映射為固定長度的字串，類似於數據的「指紋」，可以唯一標識輸入數據。比特幣使用 SHA-256 作為雜湊函數，以確保交易的唯一性和數據的不可篡改性。
 
 * Digital Signature：數位簽章是一種加密技術，用於驗證消息發送者的身份以及消息的完整性。它類似於手寫簽名，但更為安全，因為它通過加密算法確保數據在傳輸過程中不被篡改。數位簽章結合了雜湊函數和私密密鑰：對消息進行雜湊後生成固定長度的雜湊值，然後發送者使用私密密鑰對其加密。接收者可用公開密鑰解密簽章，並將解密後的雜湊值與重新計算的雜湊值進行比對，以確保消息的完整性和真實性。
 
-# Decentralized Network Consensus Mechanisms
+# Consensus Mechanisms
 
 ## 一致性問題 Consistency (Agreement)
 
@@ -113,5 +112,6 @@
 ## Native Currency Economic Incentive System
 
 ## 資料參考
-[Soft Fork and Hard Fork](https://www.samsonhoi.com/846/blockchain_hardfork_softfork)
-[ 共識問題 ](https://poweichen.gitbook.io/blockchain-guide-zh/bitcoin/consensus)
+* [Soft Fork and Hard Fork](https://www.samsonhoi.com/846/blockchain_hardfork_softfork)
+
+* [共識問題](https://poweichen.gitbook.io/blockchain-guide-zh/bitcoin/consensus)
