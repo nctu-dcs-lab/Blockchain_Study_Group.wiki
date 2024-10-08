@@ -61,3 +61,5 @@ Link: https://github.com/nctu-dcs-lab/Blockchain_Study_Group/wiki/Money,-Ledgers
 
 How to convert public key into address in detail  
 雜湊與加密差別
+
+一次性簽章
