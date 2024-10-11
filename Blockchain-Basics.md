@@ -39,6 +39,20 @@ https://syshen.medium.com/%E5%8D%80%E5%A1%8A%E9%8F%88%E5%84%B2%E5%82%99%E8%AD%89
 
 https://medium.com/@enterprise.eric320/%E4%B8%8D%E6%87%82%E7%A8%8B%E5%BC%8F-%E4%B9%9F%E8%83%BD%E7%90%86%E8%A7%A3%E7%9A%84%E5%8D%80%E5%A1%8A%E9%8F%88%E9%8C%A2%E5%8C%85%E6%8A%80%E8%A1%93%E5%8E%9F%E7%90%86-%E4%BA%8C-%E9%9D%9E%E5%B0%8D%E7%A8%B1%E5%8A%A0%E5%AF%86-%E6%95%B8%E4%BD%8D%E7%B0%BD%E7%AB%A0-a401f4cce623
 
+### One-time signature (一次性簽章)
+* 生成一對金鑰：私鑰用於簽章，公鑰用於驗證。
+* 每個私鑰只能使用一次。
+* 同一個私鑰被多次使用，系統的安全性將大幅降低，容易受到各種密碼分析攻擊。
+* 一次性簽章方案被認為是抗量子的，因為它們不依賴於質因數分解或離散對數等問題
+#### Lamport One-Time Signatures
+非常簡單且速度快，但金鑰和簽章尺寸非常大，實際應用受限。
+#### Winternitz One-Time Signatures
+在簽章大小和計算效率之間提供了權衡，可調整參數以適應需求，但金鑰大小仍然較大，生成和驗證速度中等。
+
+詳細可參考(OTS部分): https://hackmd.io/sAHDAHGKSHORWAM8H2WIQw
+
+https://codingman.cc/one-time-signature/
+
 ### Demo
 https://andersbrownworth.com/blockchain/public-private-keys/
 
