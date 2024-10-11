@@ -49,7 +49,7 @@ https://medium.com/@enterprise.eric320/%E4%B8%8D%E6%87%82%E7%A8%8B%E5%BC%8F-%E4%
 #### Winternitz One-Time Signatures
 在簽章大小和計算效率之間提供了權衡，可調整參數以適應需求，但金鑰大小仍然較大，生成和驗證速度中等。
 
-詳細可參考(OTS部分): https://hackmd.io/sAHDAHGKSHORWAM8H2WIQw
+![](https://i.imgur.com/lJF51Lq.png)
 
 https://codingman.cc/one-time-signature/
 
