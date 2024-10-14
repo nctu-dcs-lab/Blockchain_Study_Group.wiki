@@ -229,4 +229,5 @@ Poisson 過程是一個用來描述在固定時間內，稀疏但隨機事件發
 
 ---
 參考原始影片1：https://youtu.be/yFVtsGJN-Mo?si=BzsiKehog31EetGB
+
 參考原始影片2：https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/resources/session-5-blockchain-basics-transactions/
