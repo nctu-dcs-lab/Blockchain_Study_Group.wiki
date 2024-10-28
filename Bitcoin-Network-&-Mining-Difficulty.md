@@ -20,9 +20,30 @@ simple, robust but not effective
 ---
 
 # Mining Difficulty
-## Mining Review
+## Mining 複習
 
-2016 
+* 為什麼要有挖礦獎勵？
+
+* Proof of work
+
+* Block 產生時間
+
+* 問題？ 如果有人利用這10分鐘去購買超大量的資源來去取的最長鏈的主導權？
+
+* Difficulty
+
+目標：增加算力？增加人力？需要讓挖礦時間維持在約10分鐘產出一個Block
+
+每 2016 個 block 會調整一次挖礦難度
+
+為何是 2016 個 block 60（分鐘/小時） * 0.1（個/分鐘） * 24(小時/天) * 14(天) = 2016(個)
+
+如果兩週間產生的block數量大於 2016 個 -> 平均產生block實踐少於10分鐘 -> 調高挖礦難度
+反之，如果兩週間產生的block數量下於 2016 個 -> 平均產生block時間大於10分鐘 -> 降低挖礦難度
+
+* 問題？ 傾向中心化
+當礦工增加或算力增加，挖礦難度相段提升，代表要消耗更多
+提高難度代表
 
 # Resources
 * [Mining Difficulty - Simply Explained](https://www.youtube.com/watch?v=o1gOyhU6XEw)
