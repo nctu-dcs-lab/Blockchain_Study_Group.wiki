@@ -19,11 +19,16 @@ simple, robust but not effective
 
 ---
 
-# Mining Difficulty
-## Mining 複習
-挖礦指的是Miner透過暴力嘗試 Nonce 數值來使Block Header在Hash過後來讓小於等於某個target，即可拿到礦工獎勵（Bitcoin）.
+# Mining Difficulty 挖礦難度
+
+## Mining
+
+挖礦指的是Miner透過暴力嘗試 Nonce 數值來使Block Header在Hash過後來讓小於等於某個target（如下面所標註），即可拿到挖礦獎勵（Bitcoin）.
 
 Hash(block header + nonce) <= Target Hash
+
+其中挖礦獎勵每一段時間會進行調整，最終會讓Bitcoin 數量維持一個固定的數值保障他的稀缺性。
+
 
 ### Difficulty 挖礦難度
 
@@ -51,7 +56,7 @@ target = target * (actual_time / expected_time)
 如果兩週間產生的block數量大於 2016 個 -> 平均產生block實踐少於10分鐘 -> 調高挖礦難度
 反之，如果兩週間產生的block數量下於 2016 個 -> 平均產生block時間大於10分鐘 -> 降低挖礦難度
 
-* 問題？ 傾向中心化
+### 問題討論？ 傾向中心化
 當礦工增加或算力增加，挖礦難度相段提升，代表要消耗更多
 提高難度代表拉高挖礦門檻（增加挖礦成本）那到時候是不是挖礦資源都掌握在能負擔挖礦成本的礦工手上。
 
