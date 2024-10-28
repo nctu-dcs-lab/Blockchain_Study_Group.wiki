@@ -4,10 +4,10 @@
 - 交易結構
 ```
 "result":{
-        "txid": "921a...dd24",
-        "hash": "921a...dd24",
+        "txid": "921a...dd24",       //交易的ID
+        "hash": "921a...dd24",       //交易的hash
         "version": 1,                //比特幣協議的版本
-        "size": 226,
+        "size": 226,                 // (bytes)
         "locktime": 0,               //設定交易的生效時間
         "vin": [...],
         "vout": [...],
