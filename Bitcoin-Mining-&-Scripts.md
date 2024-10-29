@@ -72,7 +72,6 @@
     - step1 ![](https://i.imgur.com/AucUaRm.png)
     - step2 ![](https://i.imgur.com/nzMZutX.png)
     - step3: 用 PubKey 檢查 Sig 是否正確 ![](https://i.imgur.com/7FGwkV9.png)
-- 實例 ![](https://i.imgur.com/m0Ebl4Q.png)
 
 ### P2PKH（Pay to Public Key Hash）
 - 形式
@@ -93,8 +92,7 @@
     - step5 ![](https://i.imgur.com/jLklykT.png)
     - step6: 若 stack 最上面兩個 PubKeyHash 相同，則取出 ![](https://i.imgur.com/OKQ5Har.png)
     - step7: 用 PubKey 檢查 Sig 是否正確 ![](https://i.imgur.com/WSQzkQS.png)
-- 實例
-        - ![](https://i.imgur.com/SMvreJl.png)
+
 ### P2SH（Pay to Script Hash）
 - 形式
     - input script:
@@ -171,6 +169,5 @@
             - step4 ![](https://i.imgur.com/tHOdjao.png)
             - step5 ![](https://i.imgur.com/NyrwMgy.png)
             - step6 ![](https://i.imgur.com/jBmso3i.png)
-    - 實例
-        - ![](https://i.imgur.com/YSHRSLQ.png)
+    
 https://learnmeabitcoin.com/technical/transaction/locktime/
