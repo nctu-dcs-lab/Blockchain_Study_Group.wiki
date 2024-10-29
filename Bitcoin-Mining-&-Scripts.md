@@ -163,7 +163,7 @@
             - step2 ![](https://i.imgur.com/AduFIWp.png)
 
 ### 多重簽名
-- 最早的多重簽名，目前已不推薦使用 ![](https://i.imgur.com/v1zbhiD.png)
+![](https://i.imgur.com/v1zbhiD.png)
 - 腳本執行
     - step1 ![](https://i.imgur.com/8iPzGOf.png)
     - step2 ![](https://i.imgur.com/SHLGh8H.png)
