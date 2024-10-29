@@ -53,7 +53,7 @@ https://www.blocktempo.com/updated-eth-roadmap-diagram/
 * 這種技術可以讓節點之間傳輸更少的數據，從而大幅降低節點同步和驗證的成本。
 * 缺點：對抗量子計算機的安全性較差
 
-![image](https://hackmd.io/_uploads/HJh5F8AeJe.png)
+![image](https://i2.wp.com/abmedia.io/wp-content/uploads/2024/10/verkle-trees.png?quality=90&ssl=1&w=1024)
 
 https://abmedia.io/vitalik-the-verge-verkle-trees-stateless-validation
 
