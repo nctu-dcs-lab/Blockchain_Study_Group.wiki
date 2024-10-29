@@ -119,6 +119,14 @@
 
 ### P2SH（Pay to Script Hash）
 使用P2SH時，複雜的腳本詳細說明了花費輸出（贖回腳本）的條件，但不是在output script中顯示。只有它的hash在output script中，這將費用和複雜性的負擔從交易的發送者轉移到了接收者（消費者）。
+- input script 要给出一些簽名（數目不定）及一段序列化的 redeemScript
+    - 驗證時分兩步：
+        1. 驗證這段序列化的 redeemScript 是否與 output script 中的哈希值匹配？
+        2. 反序列化並執行 redeemScript ，驗證 input script 中給出的簽名是否正確？
+    - redeemScript 的形式
+        - P2PK 形式
+        - P2PKH 形式
+        - 多重簽名形式
 - 形式
     - input script:
         - ...
