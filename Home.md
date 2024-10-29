@@ -65,3 +65,5 @@ How to convert public key into address in detail
 一次性簽章
 
 CAP
+
+找不到挖礦解答時 調整的順序
