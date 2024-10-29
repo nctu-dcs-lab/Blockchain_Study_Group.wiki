@@ -1,14 +1,16 @@
 # Bitcoin Network & Mining Difficulty
 
 # Bitcoin Network
+
+### Bitcoin Network Portocol
  * application layer: Bitcoin Blockchain
   
-所有的節點都是平等的，加入前都需要找一個種子節點 seed node 並透過TCP連線（方便穿過防火牆）
+所有的節點都是平等的，加入前都需要找一個種子節點 seed node，來去告訴你網路中的其他節點。節點間是透過TCP連線（方便穿過防火牆）
 * network layer: P2P Overlay Network
 
 ### 比特幣網路原則
 simple, robust but not effective
-透過 flooding 傳播，且節點不限制地域性，假設一個節點在美國他的下一個節點可能在台灣或俄羅斯，
+透過 flooding 傳播，且節點跟地域拓樸無關，假設一個節點在美國他的下一個節點可能在台灣或俄羅斯，
 
 比特幣中每個節點要維護一個等待上鏈交易的集合
 第一次聽到某個交易後把它加入到等待交易的集合，並且傳給你的鄰居節點
@@ -20,7 +22,8 @@ simple, robust but not effective
 
 當一個節點發佈可能會產生一些問題
 * 網路延遲導致收到的順序不一樣
-* 不誠實問
+* 不誠實問題，發佈惡意區塊或接收惡意區塊
+這是去中心化和不穩定性，這使得每個交易的處理結果無法保證，而只能依賴於參與者的"最佳努力"來達成目標。
 ---
 
 # Mining Difficulty 挖礦難度
