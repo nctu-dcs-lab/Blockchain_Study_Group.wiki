@@ -128,15 +128,7 @@
         - HASH160
         - PUSHDATA(redeemScriptHash)
         - EQUAL
-- 說明
-    - input script 要给出一些簽名（數目不定）及一段序列化的 redeemScript
-    - 驗證時分兩步：
-        1. 驗證這段序列化的 redeemScript 是否與 output script 中的哈希值匹配？
-        2. 反序列化並執行 redeemScript ，驗證 input script 中給出的簽名是否正確？
-    - redeemScript 的形式
-        - P2PK 形式
-        - P2PKH 形式
-        - 多重簽名形式
+
 
 - 用 P2SH 實現 P2PK
     - 形式
