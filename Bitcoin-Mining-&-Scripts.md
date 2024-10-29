@@ -12,8 +12,8 @@
         "vin": [...],
         "vout": [...],
         "blockhash": "0000000000000000002c510d...5c0b",
-        "cinfirmations": 23,
-        "time": 1530846727,          //交易產生的時間
+        "confirmations": 23,
+        "time": 1530846727,          //交易產生的時間 
         "blocktime": 1530846727      //區塊產生的時間
 }
 ```
@@ -173,3 +173,4 @@
             - step6 ![](https://i.imgur.com/jBmso3i.png)
     - 實例
         - ![](https://i.imgur.com/YSHRSLQ.png)
+https://learnmeabitcoin.com/technical/transaction/locktime/
