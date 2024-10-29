@@ -67,3 +67,5 @@ How to convert public key into address in detail
 CAP
 
 找不到挖礦解答時 調整的順序
+
+WHy 出塊時間不大於十分鐘
