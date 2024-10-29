@@ -37,7 +37,7 @@ https://coindada.com/article/what-is-pos-proof-of-stake/
 
 ## *Ethereum Roadmap Update
 
-![1-1](https://hackmd.io/_uploads/Byr7v8Axyx.jpg)
+![1-1](https://image.blocktempo.com/2023/12/1-1.jpg)
 
 * **The Merge**：已於2022年完成，將以太坊從工作量證明 (PoW) 共識轉移到權益證明 (PoS)。
 * **The Surge**：引入分片 (Sharding) 技術，以提高網路的擴展性。分片將區塊鏈分割成小型的分片 (Shards)，使每秒交易量提升至100,000筆。
