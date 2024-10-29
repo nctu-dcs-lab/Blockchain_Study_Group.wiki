@@ -118,6 +118,7 @@
     - step7: 用 PubKey 檢查 Sig 是否正確 ![](https://i.imgur.com/WSQzkQS.png)
 
 ### P2SH（Pay to Script Hash）
+使用P2SH時，複雜的腳本詳細說明了花費輸出（贖回腳本）的條件，但不是在output script中顯示。只有它的hash在output script中，這將費用和複雜性的負擔從交易的發送者轉移到了接收者（消費者）。
 - 形式
     - input script:
         - ...
