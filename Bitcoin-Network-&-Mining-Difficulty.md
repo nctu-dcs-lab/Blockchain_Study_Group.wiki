@@ -3,7 +3,7 @@
 # Bitcoin Network
  * application layer: Bitcoin Blockchain
   
-所有的節點都是平等的，加入前都需要找一個種子節點（TCP連線）
+所有的節點都是平等的，加入前都需要找一個種子節（TCP連線）
 * network layer: P2P Overlay Network
 
 ### 比特幣網路原則
