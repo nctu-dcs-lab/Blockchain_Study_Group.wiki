@@ -152,7 +152,7 @@ Coinbase 交易是每個區塊的第一筆交易，它記錄礦工的區塊獎�
 #### 挖礦困難
 
 在挖礦過程中，礦工的目標是找到符合難度要求的 **nonce**，以產生一個有效的區塊。然而，隨著越來越多人加入挖礦，並且電腦的算力不斷提升，礦工經常會遍歷所有可能的 nonce 值，仍無法產生新的區塊。因此，當 nonce 的範圍不足以產生有效hash時，礦工可以更改區塊頭中的其他變數來繼續嘗試。
-![image alt](https://www.researchgate.net/profile/Sandeep-Panda-9/publication/344961053/figure/fig1/AS:1050019109031937@1627355472158/Structure-of-a-Block-The-block-header-provides-a-summarized-information-about-the-block.ppm)
+![image alt](https://www.researchgate.net/publication/344961053/figure/fig1/AS:1050019109031937@1627355472158/Structure-of-a-Block-The-block-header-provides-a-summarized-information-about-the-block.ppm)
 從header的結構來看，除了 **nonce** 之外，還有其他可修改來繼續嘗試生成有效的區塊。包括：
 
 - **Timestamp**
@@ -227,7 +227,12 @@ Poisson 過程是一個用來描述在固定時間內，稀疏但隨機事件發
 - 每次hash計算的成功機率很小，但礦工進行的hash嘗試次數非常多。
 - **區塊產生時間服從指數分布**：Poisson 過程的特性之一是事件發生的時間間隔服從指數分布。比特幣網絡設定的區塊生成間隔平均為 10 分鐘，但這只是期望值。實際上，區塊生成時間是隨機的且無記憶性的，即使你已經等待了 10 分鐘沒挖到礦，仍然需要等待大約10分鐘才能挖出下個區塊。
 
-## QA
+## Q&A
+### 1. 找不到挖礦解答時 調整的順序
+A: 
+1. 更改version number
+2. 更改timestamp
+3. 更改coinbase裡的自訂空間(extra nonce)
 
 ---
 參考原始影片1：https://youtu.be/yFVtsGJN-Mo?si=BzsiKehog31EetGB
