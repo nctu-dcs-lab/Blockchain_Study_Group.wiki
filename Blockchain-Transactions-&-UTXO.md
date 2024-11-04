@@ -153,6 +153,7 @@ Coinbase 交易是每個區塊的第一筆交易，它記錄礦工的區塊獎�
 
 在挖礦過程中，礦工的目標是找到符合難度要求的 **nonce**，以產生一個有效的區塊。然而，隨著越來越多人加入挖礦，並且電腦的算力不斷提升，礦工經常會遍歷所有可能的 nonce 值，仍無法產生新的區塊。因此，當 nonce 的範圍不足以產生有效hash時，礦工可以更改區塊頭中的其他變數來繼續嘗試。
 ![image alt](https://www3.ntu.edu.sg/home/ehchua/programming/blockchain/images/Bitcoin_BlockStructure.png)
+
 從header的結構來看，除了 **nonce** 之外，還有其他可修改來繼續嘗試生成有效的區塊。包括：
 
 - **Timestamp**
