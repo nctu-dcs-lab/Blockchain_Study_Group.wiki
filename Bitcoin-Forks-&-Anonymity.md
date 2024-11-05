@@ -64,4 +64,4 @@
         - Alice 把 𝐸(𝑥) 和 𝐸(𝑦) 的數值發給 Bob
         - Bob 透過收到的 𝐸(𝑥) 和 𝐸(𝑦) 計算出 𝐸(𝑥 + 𝑦) 的值
         - Bob 同時計算 𝐸(7) 的值，如果 𝐸(𝑥 + 𝑦) = 𝐸(7)，那麼驗證通過，否則驗證失敗。
-
+https://kanga.exchange/university/en/courses/advanced-course/lessons/27-coin-mixing-vs-coin-join-definition-opportunities-and-threats/
