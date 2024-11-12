@@ -231,9 +231,8 @@ Poisson 過程是一個用來描述在固定時間內，稀疏但隨機事件發
 ## Q&A
 ### 1. 找不到挖礦解答時 調整的順序
 A: 
-1. 更改version number
-2. 更改timestamp
-3. 更改coinbase裡的自訂空間(extra nonce)
+1. 更改timestamp
+2. 更改coinbase裡的自訂空間(extra nonce)
 
 ---
 參考原始影片1：https://youtu.be/yFVtsGJN-Mo?si=BzsiKehog31EetGB
