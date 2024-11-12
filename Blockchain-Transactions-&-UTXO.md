@@ -233,6 +233,7 @@ Poisson 過程是一個用來描述在固定時間內，稀疏但隨機事件發
 A: 
 1. 更改timestamp
 2. 更改coinbase裡的自訂空間(extra nonce)
+
 (流程參考:https://www.reddit.com/r/Bitcoin/comments/uz7tsm/bitcoin_mining_what_am_i_missing_about/)
 
 ---
