@@ -31,8 +31,8 @@ Let’s keep learning and growing together! 😎😎😎
 | 11/12 | Ethereum Transaction Trees & GHOST | Playlist - ETH Transaction and Receipt Trees (17) / ETH GHOST (18) | 盧湧恩 |
 | 11/12 | Ethereum Mining & Proof of Stake | Playlist - ETH Mining Algorithm (19) / Proof of Stake (21) | 洪崇維 |
 | 11/19 | Smart Contracts & DApps | Playlist - ETH Smart Contracts (22) / Class - Session 6 | 曾丞綱 |
-| 11/19 | Technical Challenges | Class - Session 7 | - |
-| 11/26 | Public Policy & Permissioned Systems | Class - Session 8 / 9 | - |
+| 11/19 | Technical Challenges | Class - Session 7 | 林楷偉 |
+| 11/26 | Public Policy & Permissioned Systems | Class - Session 8 / 9 | 林楷偉 |
 | 11/26 | Hyperladger Frabric | - | - |
 
 ## Email template
