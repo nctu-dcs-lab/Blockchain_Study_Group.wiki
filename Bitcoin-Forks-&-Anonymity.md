@@ -6,7 +6,7 @@
     - 硬分叉 hard fork
     - 軟分叉 soft fork
 
-# Hark Fork
+# Hard Fork
 -  舊版系統的節點無法驗證的新版系統的節點打包的區塊，互不兼容
 
 - 實際案例:
