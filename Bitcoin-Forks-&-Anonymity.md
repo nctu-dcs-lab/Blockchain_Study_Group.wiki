@@ -68,3 +68,4 @@
 
 
 https://kanga.exchange/university/en/courses/advanced-course/lessons/27-coin-mixing-vs-coin-join-definition-opportunities-and-threats/
+https://academy.binance.com/zt/articles/what-is-zero-knowledge-proof-and-how-does-it-impact-blockchain#%E9%9B%B6%E7%9F%A5%E8%AD%98%E8%AD%89%E6%98%8E%E7%9A%84%E4%BE%B7%E9%99%90%E6%80%A7
