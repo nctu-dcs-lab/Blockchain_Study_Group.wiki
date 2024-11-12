@@ -28,7 +28,7 @@ Let’s keep learning and growing together! 😎😎😎
 | 11/5  | Bitcoin Forks & Anonymity | Playlist - BTC Fork (10) / BTC Anonymity (12) | 曾丞綱 |
 | 11/5  | Ethereum Overview | Playlist - ETH Overview (14) | 林楷偉 |
 | 11/5 | Ethereum Accounts & State Trees | Playlist - ETH Accounts (15) / ETH State Tree (16) | 盧湧恩 |
-| 11/12 | Ethereum Transaction Trees & GHOST | Playlist - ETH Transaction and Receipt Trees (17) / ETH GHOST (18) | - |
+| 11/12 | Ethereum Transaction Trees & GHOST | Playlist - ETH Transaction and Receipt Trees (17) / ETH GHOST (18) | 盧湧恩 |
 | 11/12 | Ethereum Mining & Proof of Stake | Playlist - ETH Mining Algorithm (19) / Proof of Stake (21) | 洪崇維 |
 | 11/19 | Smart Contracts & DApps | Playlist - ETH Smart Contracts (22) / Class - Session 6 | 曾丞綱 |
 | 11/19 | Technical Challenges | Class - Session 7 | - |
