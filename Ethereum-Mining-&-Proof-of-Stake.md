@@ -180,4 +180,5 @@ Ethereum 完全的 Proof of Stake 機制代表了一個環保、可持續的區�
 
 ---
 參考影片1：https://youtu.be/fNc9LIWs6X8?si=AumMGdQ68nm0XgPn
+
 參考影片2：https://youtu.be/ytHBMTmtBsc?si=Tx5EXbs3SuHxlJgZ
