@@ -12,6 +12,16 @@
 * Ethereum採用全新的共識機制(ghost協議共識機制)，出塊時間約15秒。
 * 目前Ethereum已改為POS。
 
+### LMD-GHOST
+以太坊在轉為權益證明（Proof of Stake, PoS）後，採用了 Casper FFG（Finality Gadget） 和 LMD-GHOST（Latest Message Driven Greedy Heaviest Observed Subtree） 作為其共識機制的重要部分。
+
+1. **協議核心轉換到 PoS**：在 PoW 中，GHOST 是用於解決「孤塊」的處理問題，在 PoS 中，由於不存在挖礦競爭，LMD-GHOST 的核心工作變成基於驗證者的最新投票（最新訊息）來判斷「最重」子樹。
+2. **結合 Casper FFG 提供終結性**：LMD-GHOST 用於選擇檢查點之間的區塊（即動態分叉選擇），Casper FFG 用於提供檢查點之間的最終確定性。
+
+![image](https://hackmd.io/_uploads/S1gDsq_z1x.png)
+
+https://news.cnyes.com/news/id/4978319
+
 ### Proof of Stake(權益證明)
 * 在 PoS 權益證明機制中，會根據節點質押的代幣數量和質押代幣的時間長短進行評分，評分最高的節點有更大的機會被選中來驗證交易並獲得獎勵。
 * PoS運作方式
