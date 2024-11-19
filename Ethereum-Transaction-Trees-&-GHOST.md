@@ -290,6 +290,8 @@ graph TD
 - Each validator periodically broadcasts an attestation (a vote) indicating the block they consider to be the head of the chain.
 
 
+![aea369ae5f50f9eed3a0cbae2dad33f096043fe0 png](https://github.com/user-attachments/assets/e566190e-a4a9-4b04-87b0-cbf355d8c9e4)
+
 
 ### Finality
 
