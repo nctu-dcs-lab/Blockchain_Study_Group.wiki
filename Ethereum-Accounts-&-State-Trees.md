@@ -360,3 +360,98 @@ Ethereum maintains several tries for different aspects of the blockchain:
 3. **Transaction Trie**: Contains all the transactions included in a block
 
 4. **Receipts Trie**: Stores the receipts of each transaction, including execution results
+
+
+Radix Tree insert
+
+1. Search the tree until we can make no further progress
+
+2. two possible outcome
+
+   1. Add a new outgoing edge labeled with all remaining elements in the input string
+
+   2. if there is already an outgoing edge sharing a prefix with the remaining input string, we split it into two edges (the first labeled with the common prefix) and proceed
+
+```plain
+SLOW
+SLOWING
+insert SLOWER
+```
+
+```mermaid
+graph TD
+    N0[Root]
+    N1[SLOW]
+    N2[ING]
+
+    N0 --> N1
+    N1 --> N2
+```
+
+```mermaid
+graph TD
+    N0[Root]
+    N1[SLOW]
+    N2[ER]
+
+    N0 --> N1
+    N1 --> N2
+```
+
+```plain
+SLOW
+insert SLOPE
+```
+
+```mermaid
+graph TD
+    N0[Root]
+    N1[SLOW]
+
+    N0 --> N1
+```
+
+```mermaid
+graph TD
+    N0[Root]
+    N1[SLO]
+    N2[W]
+    N3[PE]
+
+    N0 --> N1
+    N1 --> N2
+    N1 --> N3
+```
+
+```plain
+SLOPE
+SLOW
+insert SLEEP
+```
+
+```mermaid
+graph TD
+    N0[Root]
+    N1[SLO]
+    N2[W]
+    N3[PE]
+
+    N0 --> N1
+    N1 --> N2
+    N1 --> N3
+```
+
+```mermaid
+graph TD
+    N0[Root]
+    N1[SL]
+    N4[O]
+    N2[W]
+    N3[PE]
+    N5[EEP]
+    N0 --> N1
+    N1 --> N4
+    N4 --> N3
+    N4 --> N2
+    N1 --> N5
+```
