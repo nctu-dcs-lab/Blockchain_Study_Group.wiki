@@ -32,7 +32,7 @@ Let’s keep learning and growing together! 😎😎😎
 | 11/26 | Ethereum Mining & Proof of Stake | Playlist - ETH Mining Algorithm (19) / Proof of Stake (21) | 洪崇維 |
 | 12/3 | Smart Contracts & DApps | Playlist - ETH Smart Contracts (22) / Class - Session 6 | 曾丞綱 |
 | 12/3 | Technical Challenges & Public Policy & Permissioned Systems | Class - Session 7 / 8 / 9 | 林楷偉 |
-| 12/3 | Hyperladger Frabric | - | - |
+| 12/3 | Hyperladger Frabric |  | 張百寬 |
 
 ## Email template
 
