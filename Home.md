@@ -74,3 +74,5 @@ LMD-GHOST （ GHOST POW->POS )
 Patricia Tree
 
 POS validate block
+
+FFG LDM Ghost 現狀
