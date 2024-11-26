@@ -72,3 +72,5 @@ WHy 出塊時間不大於十分鐘
 LMD-GHOST （ GHOST POW->POS )
 
 Patricia Tree
+
+POS validate block
