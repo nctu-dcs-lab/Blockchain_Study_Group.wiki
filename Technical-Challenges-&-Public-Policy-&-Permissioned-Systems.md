@@ -8,11 +8,11 @@
 * **安全性**：雖然區塊鏈技術本身被認為是安全的，但仍然存在漏洞和攻擊的風險，特別是在側鏈和第二層解決方案等領域。
 
 > 量子計算威脅迫近，公鑰加密系統將被攻破，急需全面升級！
-> 基於橢圓曲線數位簽章算法 (ECDSA) 的區塊鏈系統。
-https://hao.cnyes.com/post/85932?utm_source=cnyes&utm_medium=home&utm_campaign=postid
+> 基於橢圓曲線數位簽章算法 (ECDSA) 的區塊鏈系統
+> https://hao.cnyes.com/post/85932?utm_source=cnyes&utm_medium=home&utm_campaign=postid
 
-> zk-STARK 技術助以太坊實現量子防護，專家：量子危機恐誇大。
-https://abmedia.io/zk-stark-ethereum-quantum-protection
+> zk-STARK 技術助以太坊實現量子防護，專家：量子危機恐誇大
+> https://abmedia.io/zk-stark-ethereum-quantum-protection
 
 ### Vitalik Buterin 的「不可能三角」
 * Vitalik Buterin認為，區塊鏈系統無法同時實現可擴展性、去中心化和安全性，只能選擇其中兩個。
@@ -31,35 +31,35 @@ https://abmedia.io/zk-stark-ethereum-quantum-protection
 * 各國政府正在努力制定管理加密金融的公共政策框架。
 
 > 中國 2021 年下達禁令全面封殺加密貨幣交易、挖礦活動，內蒙古、新疆、雲南、四川等「挖礦聖地」陸續出台排斥挖礦的政策，導致中國礦工大規模遷移。
-https://blockcast.it/2024/09/30/chinas-ex-finance-minister-urges-crypto-study-amid-us-policy-changes/
+> https://blockcast.it/2024/09/30/chinas-ex-finance-minister-urges-crypto-study-amid-us-policy-changes/
 
 * 一些國家傾向於隔離加密金融，而另一些國家則傾向於監管或整合它。
 
 > 洗錢防制法第六條將於 11 月 30 日實施：
 > 未完成洗錢防制法登記的交易所及個人幣商，不得提供虛擬資產服務，若未依法登記並提供服務，將會有 2 年以下之刑事責任以及500萬以下併科罰金。
-https://www.blocktempo.com/taiwans-new-aml-law-effective-nov-30-exchanges-and-crypto-traders-must-register/
+> https://www.blocktempo.com/taiwans-new-aml-law-effective-nov-30-exchanges-and-crypto-traders-must-register/
 
 ### 監管工具
 * **稅務合規**：政府正在制定規則，要求對加密貨幣交易徵稅。
 
-> 財政部將在3個月內提出相關交易所得課稅辦法。
-https://www.rti.org.tw/news/view/id/2228251
+> 財政部將在3個月內提出相關交易所得課稅辦法
+> https://www.rti.org.tw/news/view/id/2228251
 
 * **證券法**：證券法規用於保護投資者，並可能適用於某些加密貨幣產品，例如首次代幣發行（ICO）。
 
-> Gary Gensler 堅持認為，除了比特幣和以太幣外，SOL、ADA、MATIC 等大多數數位資產都屬於證券。
-https://www.blocktempo.com/gary-gensler-reiterates-that-many-cryptocurrencies-are-securities/
+> *Gary Gensler 堅持認為，除了比特幣和以太幣外，SOL、ADA、MATIC 等大多數數位資產都屬於證券
+> https://www.blocktempo.com/gary-gensler-reiterates-that-many-cryptocurrencies-are-securities/
 
-> 法院裁定交易所售XRP「未違反證券法」:
+> *法院裁定交易所售XRP「未違反證券法」:
 > SEC 指控瑞波自 2013 年以來，就開始透過未註冊「證券」（瑞波幣 XRP）募資，金額高達 13 億美元。
-https://www.blocktempo.com/court-fines-ripple-125-million/
+> https://www.blocktempo.com/court-fines-ripple-125-million/
 
 ### 公共政策制定過程
 * 公共政策的制定是一個複雜的過程，涉及訊息傳遞、政治黨派立場。
 * 政策制定者的個人觀點和價值觀也會影響政策的制定方向。
 
-> 重返白宮的川普，曾表示上任第一天就會開除美國證券交易委員會（SEC）現任主席 Gary Gensler。SEC主席Gary Gensler宣布明年1/20離職。
-https://www.blocktempo.com/sec-chairman-gary-gensler-announces-his-resignation-on-january-20-next-year/
+> 重返白宮的川普，曾表示上任第一天就會開除美國證券交易委員會（SEC）現任主席 Gary Gensler。SEC主席Gary Gensler宣布明年1/20離職
+> https://www.blocktempo.com/sec-chairman-gary-gensler-announces-his-resignation-on-january-20-next-year/
 
 ## Permissioned Systems
 
