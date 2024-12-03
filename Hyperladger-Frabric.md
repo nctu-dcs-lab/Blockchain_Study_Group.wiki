@@ -66,7 +66,7 @@ Fabric 由客戶端（Client）、對等節點（Peer）與排序服務（Orderi
 值得一提的是，Fabric 節點之間可以根據不同的協作場景同時建構不同通道，且每個通道都是一個獨立的區塊鏈網路，具有各自的帳本（Multi-Channel 多通道）。
 
 
-### client 
+### Client 
 最頂層的 application， user 和 Fabric 互動的介面，並透過Fabric 提供的 SDK 進行開發
 
 ### Peer 對等節點
