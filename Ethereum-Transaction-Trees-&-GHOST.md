@@ -305,3 +305,26 @@ A block must pass through a two-step upgrade procedure for a block to be finaliz
 - Two-thirds of the total staked ether must have voted in favor of that block's inclusion in the canonical chain. This condition upgrades the block to "justified". Justified blocks are unlikely to be reverted, but they can be under certain conditions.
 
 - When another block is justified on top of a justified block, it is upgraded to "finalized". Finalizing a block is a commitment to include the block in the canonical chain. It cannot be reverted unless an attacker destroys millions of ether (billions of $USD).
+
+
+### LMD-GHOST
+
+LMD-GHOST stands for "latest message-driven greedy heaviest observed sub-tree".
+
+Select the fork with the greatest accumulated weight of attestations as the canonical one (greedy heaviest subtree) and that if multiple messages are received from a validator, only the latest one is considered (latest-message driven).
+
+### Validators
+
+To participate as a validator:
+
+- Deposit 32 ETH into the deposit contract.
+
+- Run three separate pieces of software: an execution client, a consensus client, and a validator client.
+
+Validators receive new blocks from peers on the Ethereum network
+
+- The validator re-executes the transactions in the block to verify that the proposed changes to Ethereum’s state are valid and check the block signature
+
+- The validator sends a vote (called an attestation) in favor of the block across the network.
+
+If validators vote for an invalid block, they risk incurring slashing penalties.
